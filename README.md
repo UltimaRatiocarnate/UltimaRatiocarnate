@@ -5,24 +5,27 @@
 | Chaotic Apocalyps/
 |        Alias/
 |        |        Chaos.md
-|        Interests/
-|        |        FATE.mp4
-|        |        Persona.exe
-|        Hobbies/
-|        |        Coding.py
-|        |        Gaming.exe
-|        |        Watching anime.mp4
-|        Coding languages/
-|        |        Professional/
-|        |        Intermediate/
-|        |        Beginner/
+|        Fields_of_interests/
+|        |        Python programming
+|        Coding_languages/
 |        |        |        |Python.py
 |        |        |        |HTML.html
 |        |        |        |CSS.css
-|        Currently learning/
+|        Currently_learning/
 |        |        Python.py
+|        Hobbies/
+|        |        Coding.py
+|        |        Gaming.exe
 |        Credits/
 |        |        Pfp/
 |        |        |        |Tlep - Neka.cc
 
 ```
+
+Name: RyoKr
+Located: Ho Chi Minh City, Viet Nam
+From: Binh Phuoc, Viet Nam
+Major: Computer Science
+Fields_Of_Interests: ["Activity Bot", "Automation"]
+Currently_Learning: ["Python", "React", "DiscordJS"]
+Hobbies: ["Genshin Impact", "Wuthering Waves", "Open World", "Meowing Music", "Coding"]
