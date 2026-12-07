@@ -18,5 +18,5 @@
 |        |        Gaming.exe
 |        Credits/
 |        |        Pfp/
-|        |        |        Shichigatsu - danbooru.donmai.us
+|        |        |        hururu - danbooru.donmai.us
 ```
